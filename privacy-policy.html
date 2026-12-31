@@ -153,11 +153,11 @@
   <div class="doc-header">
     <div class="doc-label">Documento legal</div>
     <div class="doc-title">Política de Privacidad</div>
-    <div class="doc-date">Última actualización: 1 de mayo de 2025</div>
+    <div class="doc-date">Última actualización: 30 de diciembre de 2026</div>
   </div>
 
   <div class="highlight">
-    <p>Esta Política de Privacidad describe cómo <strong>Matanga</strong> ("nosotros", "la app") recopila, usa y protege tu información personal cuando usas nuestra aplicación móvil. Al usar Matanga, aceptas las prácticas descritas en este documento.</p>
+    <p>Esta Política de Privacidad describe cómo <strong>Matanga</strong> ("nosotros", "la app") recopila, usa y protege tu información personal cuando usas nuestra aplicación móvil.</p>
   </div>
 
   <h2>1. Información que recopilamos</h2>
@@ -172,62 +172,39 @@
 
   <h3>Información generada al usar la app</h3>
   <ul>
-    <li><strong>Datos de ubicación GPS</strong> — recopilados mientras corres para registrar tu trayectoria y determinar en qué colonias te encuentras. Solo se activa cuando la app está en uso.</li>
-    <li><strong>Actividades de carrera</strong> — distancia, duración, ritmo, splits por kilómetro y colonias conquistadas</li>
-    <li><strong>Territorios</strong> — las colonias que has conquistado y cuándo las conquistaste</li>
-    <li><strong>Token de notificaciones push</strong> — para enviarte alertas cuando alguien roba uno de tus territorios</li>
+    <li><strong>Ubicación y actividades.</strong> Posición, recorrido, fechas, duración, distancia, ritmo y parciales de tus carreras, caminatas y salidas en bicicleta.</li>
+    <li><strong>Juego.</strong> Colonias conquistadas, resultados, retos y relaciones con rivales.</li>
+    <li><strong>Notificaciones.</strong> Si las autorizas, usamos un identificador del dispositivo para enviarte avisos.</li>
   </ul>
 
-  <h3>Información de terceros</h3>
-  <ul>
-    <li><strong>Strava</strong> — si conectas tu cuenta de Strava, accedemos a tus actividades con tu permiso explícito. Puedes desconectarlo en cualquier momento desde Ajustes.</li>
-  </ul>
+  <h3>Conexión opcional con Garmin Connect™</h3>
+  <p>Estamos preparando esta función. Cuando esté disponible, podrás autorizar la conexión en Garmin Connect. Matanga importará automáticamente las actividades compatibles que sincronices. Puedes seguir usando el GPS del teléfono sin conectar Garmin.</p>
+  <p>Recibiremos identificadores de conexión y actividad, tipo de actividad, fecha, duración, distancia y, cuando estén disponibles, recorrido y hora de cada punto. Los usaremos para mostrar tu historial, evitar duplicados y calcular estadísticas y conquistas. Una actividad sin ruta GPS válida no conquistará colonias.</p>
+  <p>La integración con Strava está en pausa. Si tuviste una conexión anterior, puedes contactarnos para consultar o solicitar la eliminación de los datos asociados.</p>
 
   <h2>2. Cómo usamos tu información</h2>
-  <p>Usamos la información recopilada para:</p>
-  <ul>
-    <li>Registrar y autenticar tu cuenta</li>
-    <li>Mostrar tu posición en el mapa y calcular conquistas de colonias</li>
-    <li>Mantener el ranking global de jugadores</li>
-    <li>Enviarte notificaciones push sobre actividad en tus territorios</li>
-    <li>Sincronizar tu progreso entre dispositivos</li>
-    <li>Generar estadísticas de tu historial de carreras</li>
-    <li>Mejorar el rendimiento y la experiencia de la aplicación</li>
-  </ul>
+  <p>Usamos tus datos para gestionar tu cuenta, mostrar tu posición, registrar actividades, sincronizar tu progreso y calcular territorios, rankings y retos. También los usamos para enviarte las notificaciones que autorices.</p>
+  <p><strong>No vendemos tus datos personales.</strong> Las compras de artículos virtuales son independientes del uso de tus datos. No usaremos datos de Garmin para entrenar, ajustar, evaluar ni alimentar sistemas de inteligencia artificial, ni permitiremos que nuestros proveedores los utilicen para esos fines.</p>
 
-  <h2>3. Ubicación GPS</h2>
-  <div class="highlight">
-    <p><strong>Solo recopilamos tu ubicación GPS cuando la app está activa y estás corriendo.</strong> No rastreamos tu ubicación en segundo plano ni cuando la app está cerrada. Los datos de ubicación se usan exclusivamente para calcular trayectorias y conquistas de colonias. No vendemos ni compartimos tu ubicación con terceros.</p>
-  </div>
+  <h2>3. Ubicación GPS y segundo plano</h2>
+  <p>Matanga usa tu ubicación para mostrarte en el mapa. Cuando inicias una actividad, registra tu recorrido. Si autorizas la ubicación en segundo plano, el registro puede continuar mientras usas otra aplicación o bloqueas la pantalla. Al pausar o terminar, se detiene el seguimiento de la actividad.</p>
+  <p>Puedes cambiar los permisos en los ajustes de tu teléfono. Si los limitas, pueden faltar tramos del recorrido. Guardamos datos localmente para recuperar actividades y sincronizarlas cuando vuelva la conexión.</p>
 
-  <h2>4. Cómo compartimos tu información</h2>
-  <p>Matanga <strong>no vende tu información personal</strong>. Compartimos datos únicamente en los siguientes casos:</p>
+  <h2>4. Quién puede ver o procesar tus datos</h2>
   <ul>
-    <li><strong>Con otros usuarios de la app</strong> — tu nombre de usuario, foto de perfil y territorios conquistados son visibles públicamente en el mapa y el ranking. Esto es parte esencial de la mecánica del juego.</li>
-    <li><strong>Con Supabase</strong> — nuestro proveedor de base de datos y autenticación. Los datos se almacenan en servidores seguros.</li>
-    <li><strong>Con Expo</strong> — usamos Expo para las notificaciones push. Tu token de notificaciones se comparte con este servicio.</li>
-    <li><strong>Por requerimiento legal</strong> — si la ley lo exige o para proteger nuestros derechos legales.</li>
+    <li><strong>Otros jugadores</strong> pueden ver tu nombre de jugador, avatar, territorios y resultados del ranking. Una conquista puede revelar que estuviste en una zona. Solo mostraremos resultados derivados de Garmin si lo permiten sus condiciones y tus autorizaciones. No publicaremos tu ruta de Garmin en el mapa de territorios.</li>
+    <li><strong>Proveedores.</strong> Usamos Supabase para autenticación, almacenamiento y procesamiento, Expo para enviar notificaciones y los servicios de mapas de tu plataforma para mostrar el mapa. Garmin Connect proporcionará los datos que autorices cuando la integración esté disponible.</li>
+    <li><strong>Autoridades.</strong> Podemos comunicar información cuando la ley lo exija.</li>
   </ul>
+  <p>Si decides compartir una tarjeta, revisa el recorrido y los datos que incluye antes de enviarla.</p>
 
-  <h2>5. Retención de datos</h2>
-  <p>Conservamos tu información mientras tu cuenta esté activa. Si eliminas tu cuenta, eliminamos permanentemente:</p>
-  <ul>
-    <li>Tu perfil, nombre y correo electrónico</li>
-    <li>Tu historial de actividades</li>
-    <li>Todos los territorios que hayas conquistado</li>
-    <li>Tu token de notificaciones</li>
-  </ul>
-  <p>Puedes eliminar tu cuenta en cualquier momento desde <strong>Ajustes → Eliminar cuenta</strong>.</p>
+  <h2>5. Conservación, desconexión y eliminación</h2>
+  <p>Conservamos tu perfil, historial y progreso mientras tu cuenta esté activa. Puedes solicitar la <a href="delete-account.html">eliminación de tu cuenta</a> desde Ajustes o por correo.</p>
+  <p>Cuando la integración esté disponible, podrás revocar el acceso desde Garmin Connect o desconectar Garmin en Ajustes de Matanga. Al desconectar, dejaremos de importar actividades y eliminaremos las credenciales de la conexión.</p>
+  <p>Para solicitar la eliminación de actividades ya importadas, escribe a <a href="mailto:hola@matanga.app">hola@matanga.app</a>. Eliminar datos en Matanga no elimina los originales en Garmin Connect.</p>
 
   <h2>6. Seguridad</h2>
-  <p>Tomamos la seguridad en serio. Usamos:</p>
-  <ul>
-    <li>Cifrado TLS/HTTPS para todas las comunicaciones entre la app y nuestros servidores</li>
-    <li>Supabase Auth para gestión segura de contraseñas (bcrypt hashing)</li>
-    <li>Row Level Security (RLS) en nuestra base de datos para que cada usuario solo acceda a sus propios datos privados</li>
-  </ul>
-  <p>Sin embargo, ningún sistema es 100% seguro. Te recomendamos usar una contraseña única para Matanga.</p>
-
+  <p>Usamos Supabase Auth para gestionar la autenticación. Las credenciales de la integración y los permisos de acceso a Garmin se administrarán en el servidor. Matanga no te pedirá tu contraseña de Garmin.</p>
   <h2>7. Menores de edad</h2>
   <p>Matanga no está dirigida a menores de 13 años. No recopilamos conscientemente información de menores de esa edad. Si eres padre o tutor y crees que tu hijo ha creado una cuenta, contáctanos para eliminarla.</p>
 
@@ -237,7 +214,7 @@
     <li><strong>Acceder</strong> a los datos que tenemos sobre ti</li>
     <li><strong>Corregir</strong> información incorrecta (desde tu perfil en la app)</li>
     <li><strong>Eliminar</strong> tu cuenta y todos tus datos (desde Ajustes)</li>
-    <li><strong>Desconectar Strava</strong> en cualquier momento desde Ajustes</li>
+    <li><strong>Revocar permisos</strong> de ubicación y notificaciones desde los ajustes del dispositivo</li>
     <li><strong>Desactivar notificaciones</strong> desde la configuración de tu dispositivo</li>
   </ul>
 
